@@ -1,0 +1,502 @@
+{
+ "geoms": {
+ "geom1_point_strat": {
+ "geom": "point",
+"classed": "geom1_point_strat",
+"aes": {
+ "x": "x",
+"y": "y",
+"colour": "sampled",
+"size": "sampled",
+"key": "key",
+"showSelected1": "iteration",
+"showSelected2": "sampled" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"showSelected": [ "iteration", "sampled" ],
+"help_showSelected": [ "iteration", "sampled" ] 
+},
+"types": {
+ "colour": "rgb",
+"size": "numeric",
+"x": "numeric",
+"y": "numeric",
+"key": "character",
+"showSelected1": "integer",
+"showSelected2": "character",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom2_bar_bars": {
+ "geom": "rect",
+"classed": "geom2_bar_bars",
+"aes": {
+ "x": "stratum",
+"y": "n_pop",
+"showSelected1": "iteration" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "#4682B4",
+"alpha":      0.4,
+"showSelected": "iteration",
+"help_showSelected": "iteration" 
+},
+"types": {
+ "showSelected1": "integer",
+"PANEL": "integer",
+"group": "character",
+"ymin": "numeric",
+"ymax": "numeric",
+"xmin": "numeric",
+"xmax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom3_bar_bars": {
+ "geom": "rect",
+"classed": "geom3_bar_bars",
+"aes": {
+ "x": "stratum",
+"y": "n_sampled",
+"showSelected1": "iteration" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "#FF0000",
+"alpha":      0.8,
+"showSelected": "iteration",
+"help_showSelected": "iteration" 
+},
+"types": {
+ "showSelected1": "integer",
+"PANEL": "integer",
+"group": "character",
+"ymin": "numeric",
+"ymax": "numeric",
+"xmin": "numeric",
+"xmax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+} 
+},
+"time": {
+ "variable": "iteration",
+"ms":      800,
+"sequence": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20" ] 
+},
+"selectors": {
+ "sampled": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": [ "Sampled", "Population" ],
+"levels": [ "Sampled", "Population" ],
+"update": [
+ "geom1_point_strat" 
+] 
+},
+"iteration": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"selected": "1",
+"levels": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20" ],
+"update": [
+ "geom1_point_strat",
+"geom2_bar_bars",
+"geom3_bar_bars" 
+] 
+} 
+},
+"plots": {
+ "strat": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "sampled": {
+ "guide": "legend",
+"geoms": "point",
+"title": "sampled",
+"class": "sampled",
+"selector": "sampled",
+"is_discrete": true,
+"legend_type": [ "colour", "size" ],
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pointcolour": "#4682B4",
+"pointsize":        3,
+"pointshape":       19,
+"pointstroke":      0.5,
+"label": "Population" 
+},
+{
+ "pointcolour": "#FF0000",
+"pointsize":        6,
+"pointshape":       19,
+"pointstroke":      0.5,
+"label": "Sampled" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+      2.5,
+       5,
+     7.5,
+      10 
+] 
+],
+"y": [
+ [
+      2.5,
+       5,
+     7.5,
+      10 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     1.25,
+     2.5,
+    3.75,
+       5,
+    6.25,
+     7.5,
+    8.75,
+      10 
+] 
+],
+"y": [
+ [
+     1.25,
+     2.5,
+    3.75,
+       5,
+    6.25,
+     7.5,
+    8.75,
+      10 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+      2.5,
+       5,
+     7.5,
+      10 
+],
+"xlab": [
+ "2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"xrange": [     0.55,    10.45 ],
+"xline": true,
+"xticks": true,
+"y": [
+      2.5,
+       5,
+     7.5,
+      10 
+],
+"ylab": [
+ "2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"yrange": [     0.55,    10.45 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "Unit",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "Stratum",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"ylabs": [
+ "2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"title": "Stratified Random Sampling",
+"title_size": "13.2pt",
+"options": {
+ "width":      550,
+"height":      450 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_point_strat" 
+] 
+},
+"bars": {
+ "panel_margin_lines":     0.25,
+"legend": {},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+      2.5,
+       5,
+     7.5,
+      10 
+] 
+],
+"y": [
+ [
+        0,
+      50,
+     100,
+     150,
+     200 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     1.25,
+     2.5,
+    3.75,
+       5,
+    6.25,
+     7.5,
+    8.75,
+      10 
+] 
+],
+"y": [
+ [
+        0,
+      25,
+      50,
+      75,
+     100,
+     125,
+     150,
+     175,
+     200 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+      2.5,
+       5,
+     7.5,
+      10 
+],
+"xlab": [
+ "2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"xrange": [    0.055,   10.945 ],
+"xline": true,
+"xticks": true,
+"y": [
+        0,
+      50,
+     100,
+     150,
+     200 
+],
+"ylab": [
+ "0",
+"50",
+"100",
+"150",
+"200" 
+],
+"yrange": [      -10,      210 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "Stratum",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "Count",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"ylabs": [
+ "0",
+"50",
+"100",
+"150",
+"200" 
+],
+"title": "Sampled (red) vs Population (blue) per Stratum",
+"title_size": "13.2pt",
+"options": {
+ "width":      550,
+"height":      300 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom2_bar_bars",
+"geom3_bar_bars" 
+] 
+} 
+},
+"source": "https://github.com/hargun144/animint2-medium2",
+"title": "Stratified Random Sampling Animation" 
+}
